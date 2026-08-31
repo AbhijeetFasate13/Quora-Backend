@@ -105,7 +105,7 @@ public class DeveloperController {
 	@PutMapping("/update/{id}")
 	@Operation(summary = "Update developer.", description = "Enter the developerId and devName and/or devSkill.")
 	public ResponseEntity<String> updateDeveloper(@PathVariable int id, @RequestBody DeveloperRequestDTO dto) throws DeveloperCommunityException {
-		logger.info("Update developer API called");
+		logger.info("Update developer API called.");
 		return ResponseEntity.ok(service.updateDeveloper(id,dto));
 	}
 }
